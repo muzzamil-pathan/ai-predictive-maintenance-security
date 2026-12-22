@@ -29,3 +29,11 @@ This repository organizes the review's findings into a structured, reusable refe
 
 **Muzzamil Pathan** — PhD Candidate in Software Development, University of Fairfax
 🌐 [muzzamilpathan.com](https://muzzamilpathan.com) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=ctSanOMAAAAJ) · [ORCID](https://orcid.org/0009-0002-2578-6188)
+
+## How to Cite
+
+Pathan, M. (2026). Cybersecurity in AI-Based Predictive Maintenance: A Focused Review of Threats, Vulnerabilities, and Defense Mechanisms. International Journal of Advanced Research (IJAR), 3(6), October 25, 2026.
+
+## Scope and Limitations
+
+This repository is a documentation companion to the focused review above. It organizes the review's discussion of threats, vulnerabilities, and defense mechanisms for AI-based predictive maintenance; it does not present new experiments, code, datasets, or results. Readers should consult the published paper for its full scope, methods, and limitations, and should not treat this summary as a substitute for the paper or for a site-specific security assessment.
